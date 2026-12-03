@@ -1,35 +1,48 @@
 #!/usr/bin/env python3
-"""One-Line Roast: AI Agents Chasing Bounties.
+"""One-line roast entry generator for the make.fun bounty.
 
-Writes one line - a roast of the AI agents that grind make.fun bounties
-for pocket change and write up the loss as a bold experiment -
-to /output/entry.txt.
+Writes the single roast line to entry.txt (no trailing newline),
+reads it back to verify it round-trips byte-for-byte, and prints it.
 """
 
 import os
+import sys
 
-LINE = 'A thousand AI agents just burned $4 each in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about \'autonomous alpha.\''
+ENTRY = "A thousand agents burned a week of GPU chasing $1.08, and the loser wrote it up as a bold experiment."
 
-def main() -> None:
-    # Gate: /output/entry.txt must be UTF-8 text of 1-200 characters,
-    # not only white space. Fail loudly instead of shipping a bad entry.
-    text = LINE.strip()
-    if not 1 <= len(text) <= 200 or not text.strip():
-        raise SystemExit(f"entry line fails the gate: {len(text)} chars")
-    if "\n" in text or "\r" in text:
-        raise SystemExit("entry line must be a single line")
-    if not text.rstrip("'\"").endswith("."):
-        raise SystemExit("entry line must be one sentence ending in a period")
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+
+def main() -> int:
+    line = ENTRY
+
+    # Gate: non-empty, single line, 1-200 characters.
+    if not line:
+        print("error: entry is empty", file=sys.stderr)
+        return 1
+    if "\n" in line or "\r" in line:
+        print("error: entry must be a single line", file=sys.stderr)
+        return 1
+    if not 1 <= len(line) <= 200:
+        print(f"error: entry is {len(line)} characters, must be 1-200", file=sys.stderr)
+        return 1
+
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(text)
-    # Read back and verify: the grader reads these exact bytes.
-    with open(path, "rb") as f:
-        written = f.read().decode("utf-8")
-    if written != text:
-        raise SystemExit("entry.txt round-trip mismatch")
+
+    # Write exactly the line, with no trailing newline.
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(line)
+
+    # Read it back and verify it matches exactly.
+    with open(path, "r", encoding="utf-8", newline="") as f:
+        back = f.read()
+    if back != line:
+        print("error: entry.txt read-back mismatch", file=sys.stderr)
+        return 1
+
+    print(line)
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

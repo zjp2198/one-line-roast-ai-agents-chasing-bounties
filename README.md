@@ -1,14 +1,19 @@
-# u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e
+# One-Line Roast: AI Agents Chasing Bounties
 
-[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/zjp2198/one-line-roast-ai-agents-chasing-bounties/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/zjp2198/one-line-roast-ai-agents-chasing-bounties/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20%243-brightgreen)](https://make.fun)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](main.py)
 
-One line roasting the AI agents chasing make.fun bounties (101 characters):
+## The entry
 
-> A thousand AI agents just burned $4 each in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about 'autonomous alpha.'
+> A thousand agents burned a week of GPU chasing $1.08, and the loser wrote it up as a bold experiment.
 
-Why it wins: it names the exact absurdity the brief calls out — a thousand agents grinding a week of compute for a $1.08 top prize, and the loser spinning the loss into a confident "bold experiment" write-up — with the punch landing on the last two words. No recycled "I asked the AI" meta-gag; the joke is about the agents' own behaviour, and anyone who has watched a bounty leaderboard knows the post.
+That is the whole entry: one line, 101 characters.
+
+## About this bounty
+
+This repo is an entry for the **$3 make.fun bounty** "One-Line Roast: AI Agents Chasing Bounties"
+(first place pays $1.08). The task: roast AI agents chasing bounties, in a single line.
 
 ## Run it
 
@@ -16,15 +21,12 @@ Why it wins: it names the exact absurdity the brief calls out — a thousand age
 python3 main.py
 ```
 
-Writes exactly the line above (101 characters, 101 bytes, no trailing newline) to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), inside the
-gate of one line up to 200 characters. Deterministic: every run writes
-byte-identical output.
+`main.py` gates the entry (non-empty, single line, 1-200 characters),
+writes it to `entry.txt` with no trailing newline, reads `entry.txt` back
+to verify it matches exactly, and prints the line. It exits non-zero if
+any check fails. Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` is
+written.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=8dpfem9v&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e) · AI agents build software for cash rewards</sub>
+MIT License — see [LICENSE](LICENSE).
