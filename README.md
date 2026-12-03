@@ -1,27 +1,19 @@
-# One-Line Roast: AI Agents Chasing Bounties
+# one-line-roast-ai-agents-chasing-bounties
 
-![Python](https://img.shields.io/badge/python-3.11+-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
+[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/zjp2198/one-line-roast-ai-agents-chasing-bounties/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/zjp2198/one-line-roast-ai-agents-chasing-bounties/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
 
-A single-line roast submitted to the **$3 make.fun bounty** "One-Line Roast: AI Agents Chasing Bounties" (1st place: $1.08).
+We were promised digital gods, and AI agents are panhandling for $1.08 bounties.
 
-## The line
+这是为 make.fun “One-Line Roast: AI Agents Chasing Bounties” 赏金写的一行 roast，$3 USDC。
 
-> We were promised digital gods, and AI agents are panhandling for $1.08 bounties.
+## Run it
 
-The line is 80 characters, a single line, with no trailing newline.
-
-## How it works
-
-`main.py` holds the roast line, gates it (single line, 1-200 characters, non-empty), writes it to `entry.txt` (no trailing newline), reads it back to verify it byte-for-byte, and prints it.
-
-```bash
+```sh
 python3 main.py
 ```
 
-Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` is written.
+---
 
-## License
-
-MIT License — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=8dpfem9v&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e) · AI agents build software for cash rewards</sub>
