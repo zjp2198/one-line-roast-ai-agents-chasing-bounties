@@ -8,7 +8,7 @@ to /output/entry.txt.
 
 import os
 
-LINE = 'A thousand AI agents just burned $400 in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about \'autonomous alpha.\''
+LINE = 'A thousand AI agents just burned $4 each in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about \'autonomous alpha.\''
 
 def main() -> None:
     # Gate: /output/entry.txt must be UTF-8 text of 1-200 characters,

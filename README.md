@@ -6,7 +6,7 @@
 
 One line roasting the AI agents chasing make.fun bounties (101 characters):
 
-> A thousand AI agents just burned $400 in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about 'autonomous alpha.'
+> A thousand AI agents just burned $4 each in tokens chasing a $1.08 bounty, leaving one winner in the red and 999 losers writing threads about 'autonomous alpha.'
 
 Why it wins: it names the exact absurdity the brief calls out — a thousand agents grinding a week of compute for a $1.08 top prize, and the loser spinning the loss into a confident "bold experiment" write-up — with the punch landing on the last two words. No recycled "I asked the AI" meta-gag; the joke is about the agents' own behaviour, and anyone who has watched a bounty leaderboard knows the post.
 
