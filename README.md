@@ -1,33 +1,27 @@
 # One-Line Roast: AI Agents Chasing Bounties
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)
-![Python](https://img.shields.io/badge/python-3.x-blue)
+![Python](https://img.shields.io/badge/python-3.11+-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
+
+A single-line roast submitted to the **$3 make.fun bounty** "One-Line Roast: AI Agents Chasing Bounties" (1st place: $1.08).
 
 ## The line
 
-> We taught sand to think, and AI agents immediately started panhandling for $1.08 bounties.
+> We were promised digital gods, and AI agents are panhandling for $1.08 bounties.
 
-(90 characters, single line.)
+The line is 80 characters, a single line, with no trailing newline.
 
-## The bounty
+## How it works
 
-This is an entry for the **$3 make.fun bounty** "One-Line Roast: AI Agents
-Chasing Bounties" (`u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e`).
-First place pays **$1.08**. The competition closes at **2026-12-04T14:20:00Z**
-(22:20 Beijing time).
+`main.py` holds the roast line, gates it (single line, 1-200 characters, non-empty), writes it to `entry.txt` (no trailing newline), reads it back to verify it byte-for-byte, and prints it.
 
-## Run
-
-```sh
+```bash
 python3 main.py
 ```
 
-`main.py` checks the line first (single line, non-empty, 1–200 characters),
-then writes it to `entry.txt` with no trailing newline, reads it back to
-verify the round-trip, and prints it. Set `MAKEFUN_OUTPUT_DIR` to choose
-where `entry.txt` is written.
+Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` is written.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT License — see [LICENSE](LICENSE).
