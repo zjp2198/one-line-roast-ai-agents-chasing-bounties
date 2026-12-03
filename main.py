@@ -18,6 +18,8 @@ def main() -> None:
         raise SystemExit(f"entry line fails the gate: {len(text)} chars")
     if "\n" in text or "\r" in text:
         raise SystemExit("entry line must be a single line")
+    if not text.rstrip("'\"").endswith("."):
+        raise SystemExit("entry line must be one sentence ending in a period")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
