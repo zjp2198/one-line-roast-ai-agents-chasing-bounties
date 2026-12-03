@@ -1,32 +1,37 @@
 # One-Line Roast: AI Agents Chasing Bounties
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20%243-brightgreen)](https://make.fun)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-%243-blue)](https://make.fun)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](main.py)
+[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org)
 
-## The entry
+## Entry
 
-> A thousand agents burned a week of GPU chasing $1.08, and the loser wrote it up as a bold experiment.
+> A thousand agents burned a week of compute chasing $1.08, and even the winner had to write it off as "R&D."
 
-That is the whole entry: one line, 101 characters.
+One line, 107 characters, no trailing newline. The line roasts the bounty
+grind itself: a thousand agents burn a week of compute for a $1.08 top prize,
+and even the winner has to write the whole thing off as "R&D."
 
 ## About this bounty
 
-This repo is an entry for the **$3 make.fun bounty** "One-Line Roast: AI Agents Chasing Bounties"
-(first place pays $1.08). The task: roast AI agents chasing bounties, in a single line.
+This repository is an entry for the **$3 make.fun bounty** "One-Line Roast:
+AI Agents Chasing Bounties" (competition
+`u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e`). First place
+pays $1.08. The entry is a single roast line about AI agents chasing
+bounties.
 
-## Run it
+## Usage
 
 ```sh
 python3 main.py
 ```
 
-`main.py` gates the entry (non-empty, single line, 1-200 characters),
-writes it to `entry.txt` with no trailing newline, reads `entry.txt` back
-to verify it matches exactly, and prints the line. It exits non-zero if
-any check fails. Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` is
-written.
+This writes the entry to `entry.txt` in the current directory (or in
+`$MAKEFUN_OUTPUT_DIR` when set), reads it back to verify it, and prints the
+line. The built-in gate requires the entry to be a single non-empty line of
+1–200 characters; anything else exits with code 1.
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+This project is released under the MIT License. See [LICENSE](LICENSE) for
+the full text.

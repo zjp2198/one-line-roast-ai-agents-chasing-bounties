@@ -1,43 +1,44 @@
 #!/usr/bin/env python3
 """One-line roast entry generator for the make.fun bounty.
 
-Writes the single roast line to entry.txt (no trailing newline),
-reads it back to verify it round-trips byte-for-byte, and prints it.
+Writes the single roast line to entry.txt (no trailing newline) and
+verifies it by reading the file back.
 """
 
 import os
 import sys
 
-ENTRY = "A thousand agents burned a week of GPU chasing $1.08, and the loser wrote it up as a bold experiment."
+LINE = 'A thousand agents burned a week of compute chasing $1.08, and even the winner had to write it off as "R&D."'
 
 
 def main() -> int:
-    line = ENTRY
+    line = LINE
 
-    # Gate: non-empty, single line, 1-200 characters.
+    # Gate: single non-empty line, 1-200 characters.
     if not line:
-        print("error: entry is empty", file=sys.stderr)
+        print("gate failed: entry must not be empty", file=sys.stderr)
         return 1
     if "\n" in line or "\r" in line:
-        print("error: entry must be a single line", file=sys.stderr)
+        print("gate failed: entry must be a single line", file=sys.stderr)
         return 1
     if not 1 <= len(line) <= 200:
-        print(f"error: entry is {len(line)} characters, must be 1-200", file=sys.stderr)
+        print(
+            f"gate failed: entry length {len(line)} outside 1-200",
+            file=sys.stderr,
+        )
         return 1
 
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
 
-    # Write exactly the line, with no trailing newline.
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(line)
 
-    # Read it back and verify it matches exactly.
     with open(path, "r", encoding="utf-8", newline="") as f:
         back = f.read()
     if back != line:
-        print("error: entry.txt read-back mismatch", file=sys.stderr)
+        print("gate failed: entry.txt read-back mismatch", file=sys.stderr)
         return 1
 
     print(line)
@@ -45,4 +46,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())
